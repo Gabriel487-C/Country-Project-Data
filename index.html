@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Countries Search</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Overpass:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+        
+    </head>
+    <body>
+
+        <div class="container">
+            <div class="navbar">
+                <h3>Where in the World</h3>
+                <button id="dark-switch" class="switch"><img src="imagens/bedtime_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"> Dark Mode</button>  
+            </div>
+            <div class="main-box">
+                <div class="search-bars">
+                    <form action="#" class="formulario">
+                       <div class="Erro-Message"></div>
+                       <div class="buttons-submit-form">
+                        <input id="search" type="text" placeholder="Search for a country" autocomplete="off">
+                        <button id="submit" class="submit" type="submit"><img src="imagens/search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"></button>
+                       </div> 
+                        <div id="results" class="results"></div>   
+                    </form>
+                </div>
+                <div class="countries-box">
+                    
+                    <div data-name="Germany" class="contries">
+                        <div class="image">
+                          <img class="photo" src="" alt="imagem">
+                       </div>
+                        <p class="name"></p>
+                        <p class="population"></p>
+                        <p class="Region"></p>
+                        <p class="Capital"></p>
+                    </div>
+
+                    <div data-name="United States of America" class="contries">
+                        <div class="image">
+                          <img class="photo" src="" alt="imagem">
+                       </div>
+                        <p class="name"></p>
+                        <p class="population"></p>
+                        <p class="Region"></p>
+                        <p class="Capital"></p>
+                    </div>
+
+                    <div data-name="Brazil" class="contries">
+                        <div class="image">
+                          <img class="photo" src="" alt="imagem">
+                       </div>
+                        <p class="name"></p>
+                        <p class="population"></p>
+                        <p class="Region"></p>
+                        <p class="Capital"></p>
+                    </div>
+
+                    <div data-name="Iceland" class="contries">
+                        <div class="image">
+                          <img class="photo" src="" alt="imagem">
+                       </div>
+                        <p class="name"></p>
+                        <p class="population"></p>
+                        <p class="Region"></p>
+                        <p class="Capital"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
